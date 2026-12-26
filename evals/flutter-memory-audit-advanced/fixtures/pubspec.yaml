@@ -1,0 +1,10 @@
+name: flutter_memory_audit_advanced_fixture
+description: Multi-file synthetic Flutter fixture for evaluating ownership and lifecycle reasoning.
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter

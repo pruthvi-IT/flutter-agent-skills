@@ -1,37 +1,90 @@
 # Flutter Agent Skills
 
-Reusable engineering skills for Flutter developers and AI coding agents.
+Reusable engineering skills for **Flutter developers** and **AI coding agents**—written so both beginners and experienced engineers can understand *why* a pattern is safe or unsafe, not just *what* to change.
 
-The goal is to turn real Flutter engineering knowledge into repeatable review, implementation and verification workflows. Skills augment an agent's judgment; they are not standalone analyzers or guarantees of correct code.
+> **What is an Agent Skill?**
+> An Agent Skill is a structured folder of instructions (`SKILL.md` + `references/`) following the [Agent Skills specification](https://agentskills.io/specification). Instead of repeating long prompts every time you ask an AI to review or write Flutter code, you give the agent a skill once so it follows consistent, senior-level engineering rules.
+>
+> *Skills guide an agent's judgment; they do not replace `flutter analyze`, tests, DevTools profiling, or human review.*
 
-## Skills
+---
 
-| Skill | Focus | Status |
+## Why This Exists (A Quick Example for Beginners)
+
+When you ask an AI coding agent to "fix memory leaks in my Flutter widget," it often guesses and adds `.dispose()` everywhere. That causes real bugs:
+
+- **Wrong fix:** Disposing a `TextEditingController` or `Bloc` that was *passed in* from a parent widget (`SearchField(controller: controller)`). The parent still owns it—disposing it in the child crashes the parent!
+- **Incomplete fix:** Adding `if (mounted)` before `setState` and calling it a day. `mounted` prevents a crash, **but it does not stop a `Timer.periodic` or network request from keeping your widget alive in memory.**
+
+**`flutter-memory-audit`** teaches the agent to ask **"Who owns this resource, and when does its lifetime end?"** before suggesting a single line of code.
+
+---
+
+## Available Skills
+
+| Skill | What it covers | Status |
 | --- | --- | --- |
-| [flutter-memory-audit](skills/flutter-memory-audit/SKILL.md) | Ownership, lifecycle, memory retention and profiling (24 checks) | Initial version; structure and static agent evaluation passed; Flutter runtime verification pending |
+| [`flutter-memory-audit`](skills/flutter-memory-audit/SKILL.md) | 24 lifecycle & memory checks (`FLM-01`–`FLM-24`), ownership rules, evidence classification, and DevTools verification | Initial version (`v1`); static evals passed; Flutter runtime verification pending |
 
-## Usage
+---
 
-Use an agent that supports the [Agent Skills format](https://agentskills.io/specification). Copy the complete skill directory (including references) into the skill location supported by your agent or import it using that agent's documented workflow. Paths and discovery behavior vary by client and version.
+## How to Use It (Step-by-Step)
 
-For agents without native skill support, provide SKILL.md and the relevant reference files as task context. Do not assume a plain Markdown copy is installed automatically.
+### Option A: Agents with Native Skill Support
+*(Antigravity, Claude Code, Cursor, Codex, etc.)*
 
-Example review prompt:
+1. Copy the **entire** [`skills/flutter-memory-audit`](skills/flutter-memory-audit) folder (including `SKILL.md` and the `references/` subfolder) into your agent's skills directory.
+   - *Example (Windows / Antigravity):* `C:\Users\<your-user>\.gemini\config\skills\flutter-memory-audit\`
+   - Paths vary by tool—check your AI client's documentation for its skills folder.
+2. Mention `flutter-memory-audit` in your prompt (examples below).
 
-> Use flutter-memory-audit to review the changed Flutter feature. Trace resource ownership and dependency replacement. Report file:line evidence, severity, confidence, and classification. Do not edit files. Distinguish static lifecycle defects from confirmed runtime leaks.
+### Option B: Any AI Chat (No Skill Support Needed)
+1. Attach or paste these three files into your chat context:
+   - [`skills/flutter-memory-audit/SKILL.md`](skills/flutter-memory-audit/SKILL.md)
+   - [`skills/flutter-memory-audit/references/audit-checklist.md`](skills/flutter-memory-audit/references/audit-checklist.md)
+   - [`skills/flutter-memory-audit/references/verification.md`](skills/flutter-memory-audit/references/verification.md)
+2. Paste your Flutter code and use one of the prompts below.
 
-Example implementation prompt:
+---
 
-> Use flutter-memory-audit while implementing this feature. Use the existing project architecture. Establish resource ownership, handle late callbacks, add regression coverage, and report checks you could and could not run.
+## Example Prompts (3 Modes)
 
-## Repository
+### 1. Review Mode *(Find bugs without editing files)*
+> Use `flutter-memory-audit` to review the changed Flutter feature. Trace resource ownership and dependency replacement. Report `file:line` evidence, severity, confidence, and classification. Do not edit files. Distinguish static lifecycle defects from confirmed runtime leaks.
 
-- `skills/`: independently usable, self-contained skills.
-- `evals/`: synthetic fixtures, agent tasks and expected results for repeatable quality checks.
-- `scripts/` and `tests/`: repository format validation and tests.
-- `assets/banners/`: optional public learning-series graphics.
+### 2. Implement / Fix Mode *(Write or fix code safely)*
+> Use `flutter-memory-audit` while implementing this feature. Use the existing project architecture. Establish resource ownership, handle late callbacks, add regression coverage, and report checks you could and could not run.
 
-## Validation
+### 3. Investigate Mode *(Debug suspected memory growth)*
+> Use `flutter-memory-audit` in investigate mode to trace why memory grows when navigating to and from `<ScreenName>`. Identify the retaining path or provide a DevTools measurement plan.
+
+---
+
+## Learn the Concepts (Beginner Guide)
+
+New to Flutter memory management? Read the **[Beginner's Guide to Flutter Memory Audits](docs/BEGINNER_GUIDE.md)**—it explains:
+- **Owned vs. Borrowed resources** in plain English with side-by-side Dart examples
+- **The 5 finding classifications** (why a "static lifecycle defect" is different from a "confirmed runtime leak")
+- **Common beginner traps** (`mounted` vs. cancellation, `didUpdateWidget` swaps, `build()` side effects, and `BlocProvider` vs. `BlocProvider.value`)
+
+---
+
+## Repository Structure
+
+| Folder | Purpose |
+| --- | --- |
+| [`skills/`](skills/) | Self-contained, reusable skills (`SKILL.md` + `references/`). |
+| [`docs/`](docs/) | Plain-English guides for beginners learning how the skills work. |
+| [`evals/flutter-memory-audit/`](evals/flutter-memory-audit/) | Single-file evaluation fixture (3 faulty + 5 safe cases) and baseline comparison results. |
+| [`evals/flutter-memory-audit-advanced/`](evals/flutter-memory-audit-advanced/) | Multi-file evaluation suite testing dependency replacement, `OverlayEntry` lifetimes, Riverpod/Bloc borrowing, and async races. |
+| [`scripts/`](scripts/) & [`tests/`](tests/) | Automated skill format validator and unit tests. |
+| [`assets/banners/`](assets/banners/) | Optional graphics for sharing/documentation. |
+
+---
+
+## Validation & Evaluations
+
+Run the repository structure checks and Python unit tests locally:
 
 ```sh
 python -m pip install -r requirements-dev.txt
@@ -39,11 +92,15 @@ python scripts/validate_skills.py
 python -m unittest discover -s tests -v
 ```
 
-See [evaluation instructions](evals/flutter-memory-audit/README.md) and the [first comparison](evals/flutter-memory-audit/results/2026-12-26.md). The initial static reviews tied: both identified all three known defects without false positives among the five control cases. These checks do not prove that an agent always follows instructions or that a real app is leak-free.
+See:
+- [Basic evaluation instructions](evals/flutter-memory-audit/README.md) and [initial comparison results](evals/flutter-memory-audit/results/2026-12-26.md)
+- [Advanced multi-file evaluation suite](evals/flutter-memory-audit-advanced/README.md)
+
+---
 
 ## Contributing
 
-Learn something, reproduce it, document the decision process, add positive and negative cases, and test it. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Learn something, reproduce it, document the decision process, add both positive (buggy) and negative (safe) cases, and test it. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Planned areas: performance, architecture, networking, offline-first data, security, accessibility, testing, and mobile AI. No future skill is advertised as available until it has been added.
 
