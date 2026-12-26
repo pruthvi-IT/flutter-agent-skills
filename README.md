@@ -76,7 +76,6 @@ New to Flutter memory management? Read the **[Beginner's Guide to Flutter Memory
 | [`skills/`](skills/) | Self-contained, reusable skills (`SKILL.md` + `references/`). |
 | [`docs/`](docs/) | Plain-English guides for beginners learning how the skills work. |
 | [`evals/flutter-memory-audit/`](evals/flutter-memory-audit/) | Single-file evaluation fixture (3 faulty + 5 safe cases) and baseline comparison results. |
-| [`evals/flutter-memory-audit-advanced/`](evals/flutter-memory-audit-advanced/) | Multi-file evaluation suite testing dependency replacement, `OverlayEntry` lifetimes, Riverpod/Bloc borrowing, and async races. |
 | [`scripts/`](scripts/) & [`tests/`](tests/) | Automated skill format validator and unit tests. |
 | [`assets/banners/`](assets/banners/) | Optional graphics for sharing/documentation. |
 
@@ -92,9 +91,7 @@ python scripts/validate_skills.py
 python -m unittest discover -s tests -v
 ```
 
-See:
-- [Basic evaluation instructions](evals/flutter-memory-audit/README.md) and [initial comparison results](evals/flutter-memory-audit/results/2026-12-26.md)
-- [Advanced multi-file evaluation suite](evals/flutter-memory-audit-advanced/README.md)
+See [evaluation instructions](evals/flutter-memory-audit/README.md) and the [initial comparison results](evals/flutter-memory-audit/results/2026-12-26.md).
 
 ---
 

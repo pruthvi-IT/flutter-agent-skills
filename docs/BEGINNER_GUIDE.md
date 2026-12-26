@@ -92,4 +92,3 @@ Not every suspicious line is a confirmed leak. `flutter-memory-audit` classifies
 
 1. Read [`evals/flutter-memory-audit/fixtures/lib/audit_fixture.dart`](../evals/flutter-memory-audit/fixtures/lib/audit_fixture.dart) and try to spot the 3 bugs and 5 safe patterns yourself.
 2. Check your answers against [`evals/flutter-memory-audit/EXPECTED.md`](../evals/flutter-memory-audit/EXPECTED.md).
-3. Try the harder multi-file scenarios in [`evals/flutter-memory-audit-advanced/`](../evals/flutter-memory-audit-advanced/README.md).
