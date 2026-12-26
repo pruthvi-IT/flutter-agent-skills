@@ -1,0 +1,23 @@
+name: Propose or improve a skill
+description: Suggest a repeatable Flutter engineering workflow or report an incorrect instruction
+title: "[Skill] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / use case
+      description: Explain the recurring engineering problem and real impact.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and reproducible example
+      description: Add official references and minimal non-sensitive examples, including exceptions.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Proposed workflow and verification
+      description: What should the agent do, avoid and test?
