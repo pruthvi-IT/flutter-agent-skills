@@ -29,6 +29,7 @@ When you ask an AI coding agent to "fix memory leaks in my Flutter widget," it o
 | [`market-research`](skills/market-research/SKILL.md) | Evidence-led demand, segments, channels, feasibility and market signals | Amended revision independently manually reviewed and approved; formal evals pending |
 | [`competitor-analysis`](skills/competitor-analysis/SKILL.md) | Side-by-side alternatives, review evidence, unknowns and switching friction | Amended revision independently manually reviewed and approved; formal evals pending |
 | [`idea-validation`](skills/idea-validation/SKILL.md) | Bounded experiments, measurable hypotheses and proceed/pivot/stop decisions | Amended revision independently manually reviewed and approved; formal evals pending |
+| [`prd-generation`](skills/prd-generation/SKILL.md) | Lean or full product requirements, scope, traceability, acceptance tests and owner review | Independently manually reviewed and approved; formal behavioral evaluation and native activation checks pending ([review record](evals/results/prd-generation-independent-review-2026-12-31.md)) |
 
 ### Idea discovery workflow
 

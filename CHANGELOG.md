@@ -9,3 +9,5 @@
 - Add the product discovery workflow, synthetic walkthrough and behavior evaluation guide. Four standalone independent reviews approved the original Phase 1 revision with minor follow-ups; the amended skills passed independent manual re-review and an integrated workflow reasoning walkthrough. Formal behavioral evaluation, native activation and formal integrated workflow evaluation remain pending.
 - Document the sequential [skill development and review workflow](workflows/skill-development.md) and [original-version review record](evals/results/phase-1-independent-review-2026-12-31.md), distinguishing manual review from formal validation.
 - Extend the README and contribution guidance to cover product discovery while preserving the existing Flutter memory skill and validator.
+
+- Add the technology-neutral PRD generation skill, a scalable PRD template, requirement-writing example and evaluation cases. Independent manual review approved the reviewed revision; formal behavioral evaluation and native activation checks remain pending.
