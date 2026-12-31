@@ -7,7 +7,9 @@
 
 ## Alternatives
 
-| Alternative / type | Relevant user / workflow | Verified capabilities and conditions | Claims or unknowns | Pricing / region / date | Strength / switching cost | Evidence IDs |
+For each relevant criterion, state its status (verified present / verified absent / reported / unknown / not applicable), conditions and evidence ID. Mark documented absence only when supported by positive evidence; silence is unknown. Separate availability from quality/performance and explain not applicable when used.
+
+| Alternative / type | Relevant user / workflow | Criterion status and conditions | Quality/performance claims and unknowns | Pricing / region / date | Strength / switching cost | Evidence IDs |
 | --- | --- | --- | --- | --- | --- | --- |
 
 ## Workflow friction and review themes

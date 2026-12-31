@@ -11,6 +11,8 @@
 7. Run the repository checks and relevant Flutter/Dart tests if the SDK is available. For research skills, exercise behavioral cases when possible and mark pending evaluations explicitly. Document platform/SDK versions and known limitations.
 8. Submit a pull request describing scope, sources, validation and remaining risks.
 
+Use the [skill development and review workflow](workflows/skill-development.md) for substantive changes: independent rubric-blind review, author fixes, exact-version re-review and coordinator validation precede the owner’s merge decision. Record actual evidence and pending checks; structural checks and manual simulations are not formal evaluation.
+
 ## Review checklist
 
 - Skill name/description follow the Agent Skills specification.

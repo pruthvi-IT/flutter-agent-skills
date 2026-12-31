@@ -8,7 +8,7 @@
 
 ## Evidence ledger
 
-| ID | Claim | Kind (observed / reported / derived / hypothesis / unknown) | Source / access date | Period / market / sample / methodology | Limit |
+| ID | Claim | Kind (observed / reported / derived / hypothesis / unknown) | Source / access date | Period / market / sample / methodology | Freshness, verification and limitations |
 | --- | --- | --- | --- | --- | --- |
 
 ## Opportunity

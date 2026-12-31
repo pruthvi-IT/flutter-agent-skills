@@ -34,4 +34,4 @@ Use [problem brief](assets/problem-brief.md). Keep the evidence ledger and hypot
 
 ## Completion check
 
-A problem brief identifies the audience, desired outcome, existing behavior, uncertainty and next decision. The developer can trace every evidence-backed claim. A candidate problem is a research decision, not proof of demand.
+A problem brief identifies the audience, desired outcome, existing behavior, uncertainty and next decision. The developer can trace every evidence-backed claim. State the decision status, confidence and unresolved feasibility constraints. A candidate problem is a research decision, not proof of demand.

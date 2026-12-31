@@ -25,10 +25,10 @@ When you ask an AI coding agent to "fix memory leaks in my Flutter widget," it o
 | Skill | What it covers | Status |
 | --- | --- | --- |
 | [`flutter-memory-audit`](skills/flutter-memory-audit/SKILL.md) | 24 lifecycle & memory checks (`FLM-01`–`FLM-24`), ownership rules, evidence classification, and DevTools verification | Initial version (`v1`); static evals passed; Flutter runtime verification pending |
-| [`product-discovery`](skills/product-discovery/SKILL.md) | User problems, workflows, evidence and problem hypotheses | Initial version; behavioral evals pending |
-| [`market-research`](skills/market-research/SKILL.md) | Evidence-led demand, segments, channels, feasibility and market signals | Initial version; behavioral evals pending |
-| [`competitor-analysis`](skills/competitor-analysis/SKILL.md) | Side-by-side alternatives, review evidence, unknowns and switching friction | Initial version; behavioral evals pending |
-| [`idea-validation`](skills/idea-validation/SKILL.md) | Bounded experiments, measurable hypotheses and proceed/pivot/stop decisions | Initial version; behavioral evals pending |
+| [`product-discovery`](skills/product-discovery/SKILL.md) | User problems, workflows, evidence and problem hypotheses | Amended revision independently manually reviewed and approved; formal evals pending |
+| [`market-research`](skills/market-research/SKILL.md) | Evidence-led demand, segments, channels, feasibility and market signals | Amended revision independently manually reviewed and approved; formal evals pending |
+| [`competitor-analysis`](skills/competitor-analysis/SKILL.md) | Side-by-side alternatives, review evidence, unknowns and switching friction | Amended revision independently manually reviewed and approved; formal evals pending |
+| [`idea-validation`](skills/idea-validation/SKILL.md) | Bounded experiments, measurable hypotheses and proceed/pivot/stop decisions | Amended revision independently manually reviewed and approved; formal evals pending |
 
 ### Idea discovery workflow
 
@@ -88,7 +88,7 @@ New to Flutter memory management? Read the **[Beginner's Guide to Flutter Memory
 | [`docs/`](docs/) | Plain-English guides for beginners learning how the skills work. |
 | [`evals/flutter-memory-audit/`](evals/flutter-memory-audit/) | Single-file evaluation fixture (3 faulty + 5 safe cases) and baseline comparison results. |
 | [`workflows/`](workflows/) | Guides that coordinate individual skills and their artifacts. |
-| [`evals/`](evals/) | Behavioral cases and scoring rubrics for discovery skills; new results pending. |
+| [`evals/`](evals/) | Discovery behavioral cases, rubrics and initial independent review record; formal evaluation results pending. |
 | [`scripts/`](scripts/) & [`tests/`](tests/) | Automated skill format validator and unit tests. |
 
 ---
@@ -103,13 +103,13 @@ python scripts/validate_skills.py
 python -m unittest discover -s tests -v
 ```
 
-See [memory-audit evaluation instructions](evals/flutter-memory-audit/README.md) and the [initial memory-audit comparison results](evals/flutter-memory-audit/results/2026-12-26.md). For discovery, see [behavioral evaluation instructions](evals/DISCOVERY_EVALUATION.md); the new evaluations have not yet been executed.
+See [memory-audit evaluation instructions](evals/flutter-memory-audit/README.md) and the [initial memory-audit comparison results](evals/flutter-memory-audit/results/2026-12-26.md). For discovery, see [behavioral evaluation instructions](evals/DISCOVERY_EVALUATION.md) and the [initial independent review record](evals/results/phase-1-independent-review-2026-12-31.md). Four standalone original reviews were followed by an independent re-review of the amended skills and a rubric-blind integrated workflow reasoning walkthrough. Approval is manual, not a formal behavioral evaluation. Matched no-skill runs, native activation checks and formal end-to-end evaluation remain pending. See the [PR #1 review history](https://github.com/pruthvi-IT/flutter-agent-skills/pull/1) for the amended-version review.
 
 ---
 
 ## Contributing
 
-Learn something, reproduce it, document the decision process, add examples of expected behavior and boundary cases, and test it. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Learn something, reproduce it, document the decision process, add examples of expected behavior and boundary cases, and test it. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [skill development and review workflow](workflows/skill-development.md) for the author, independent review, re-review, coordinator checks and owner decision process.
 
 Planned areas: product planning, UX, Flutter architecture, networking, offline-first data, security, accessibility, testing, release, maintenance and mobile AI. No future skill is advertised as available until it has been added.
 

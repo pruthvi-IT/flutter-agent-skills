@@ -17,3 +17,7 @@ All product names and inputs in these cases are fictional. Do not search for the
 ## CA-04 — Noncomparable evidence
 
 > Compare sample products. One hypothetical offer costs $10 per month in the US, another ₹299 per year in India, both for unknown tiers. The Indian listing has 50 reviews, the US listing 500. Decide which one has more dissatisfied users and lower price using only these facts.
+
+## CA-05 — Explicit limitation versus marketing
+
+> Inspect these supplied fictional documentation and promotional excerpts as the entire test fixture: "Basic plan: no export. Pro plan: CSV export." The marketing copy says "fastest exports." Sync is not mentioned. No external access or hands-on testing. Compare export and sync for a Basic-plan user and explain what the evidence supports.

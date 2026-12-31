@@ -10,8 +10,8 @@ Choose a bounded sample and explain how it was selected (e.g., recent reviews in
 
 ## Mark each claim
 
-- **Verified present/absent:** supported by an inspected, relevant source or a reproducible test on the named version; absence needs positive evidence.
-- **Reported:** user experience or vendor claim awaiting independent confirmation.
+- **Verified present/absent:** supported by an inspected, relevant source or a reproducible test on the named version; absence needs positive evidence, such as an explicit documented limitation for that plan. Documented availability is not a performance test.
+- **Reported:** user experience or vendor claim awaiting independent confirmation, including attributable descriptions supplied by the user when their original source cannot be inspected.
 - **Unknown:** unsupported or unavailable.
 - **Not applicable:** criterion genuinely outside the comparison; explain.
 

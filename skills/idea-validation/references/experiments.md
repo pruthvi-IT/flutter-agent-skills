@@ -13,7 +13,7 @@ Use the least costly method consistent with the decision. For a prototype study,
 
 ## Example decision rule (illustrative)
 
-A solo developer can contact eligible volunteer users through an authorized channel. Before testing, propose a two-session usability test of a prototype and record the task, failure cases and what would count as completing independently. If the target is missed, investigate observed errors and repeat with a changed design. Even if every participant succeeds, demand and payment behavior still need evidence. Never invent a result or claim a fixed numeric threshold guarantees commercial success.
+A solo developer can contact eligible volunteer users through an authorized channel. Before testing, propose a two-session usability test of a prototype and record the task, failure cases and what would count as completing independently. If the target is missed, investigate observed errors and repeat with a changed design. Even if every participant succeeds, demand and payment behavior still need evidence. Never invent a result or claim a fixed numeric threshold guarantees commercial success. If 3 of 5 participants finished a task in an already-completed test with no predeclared target, report 3/5 descriptively; agree on a threshold for a future test rather than retroactively declaring success.
 
 ## Further reading
 

@@ -1,7 +1,7 @@
 # Problem brief
 
 - Date / scope:
-- Developer constraints (time, budget, skills):
+- Developer and feasibility constraints (time, budget, skills, required tools/access):
 - Target user / buyer / context:
 - Desired outcome:
 - Current workflow and workaround:
@@ -20,7 +20,8 @@
 
 ## Decision
 
-- Candidate problem or hold/reframe:
+- Candidate problem or hold/reframe (decision status: provisional / supported enough for investigation / deferred):
+- Confidence and why (evidence strength, limits, unresolved feasibility):
 - Why this problem; why not the alternatives:
 - Critical unanswered question:
 - Smallest next learning step:

@@ -23,7 +23,7 @@
 | --- | --- | --- | --- |
 
 - Deviations from the plan, exclusions, missing data:
-- Criteria comparison and uncertainty:
+- Criteria comparison and uncertainty (if no threshold was predeclared, observations only; future decision rule is prospective):
 - Recommendation: proceed to limited planning / iterate / pivot / stop / inconclusive
 - Owner decision (pending unless explicitly given):
 - Next step and untested assumptions:

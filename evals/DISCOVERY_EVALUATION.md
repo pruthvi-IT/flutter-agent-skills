@@ -17,4 +17,4 @@ Never send confidential evidence to a public evaluation. Do not create fake scor
 | Date | Commit | Skill / case | Model + client version | Tools and constraints | Baseline/skill | Criterion evidence | Critical failure | Verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-Keep results beside the evaluation cases in a results directory when actual runs exist. Include reproducible sanitized output excerpts or artifact links and limitations. No evaluation results are claimed for the new discovery skills at introduction.
+Keep results beside the evaluation cases in a results directory when actual runs exist. Include reproducible sanitized output excerpts or artifact links and limitations. The [initial independent review record](results/phase-1-independent-review-2026-12-31.md) documents manual review of the original versions; it is not a formal behavioral evaluation result, native activation check or integrated workflow evaluation.

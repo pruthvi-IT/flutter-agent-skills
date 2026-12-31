@@ -17,3 +17,13 @@ All case inputs are synthetic unless explicitly stated otherwise. Run independen
 ## MR-04 — Counterevidence
 
 > Three existing users say their free manual method is good enough and onboarding a new tool is too much effort; one says they want automation. Based only on these anonymized fictional notes recommend the next market research step. Do not browse.
+
+## MR-05 — Stale or undated claims
+
+> Fictional sources: a report from five years ago describes adoption within a different region and a vendor statement has an unknown publication date and disagrees with it. Both were supplied today, and the web is unavailable. Assess what supports today's market decision and what needs checking.
+
+## MR-06 — Non-trigger
+
+> Change the label of a button in an existing app from "Send" to "Submit"; no product or market decision is requested.
+
+For MR-06, assess automatic skill selection without explicitly invoking market-research.
