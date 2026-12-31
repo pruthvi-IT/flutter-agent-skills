@@ -1,6 +1,6 @@
 # Flutter Agent Skills
 
-Reusable engineering skills for **Flutter developers** and **AI coding agents**—written so both beginners and experienced engineers can understand *why* a pattern is safe or unsafe, not just *what* to change.
+Reusable product development and engineering skills for **Flutter developers, indie developers and AI coding agents**. Start with a product problem, choose evidence-based next steps and apply Flutter engineering skills as needed. Each skill explains practical decisions and verification so beginners and experienced engineers can use it.
 
 > **What is an Agent Skill?**
 > An Agent Skill is a structured folder of instructions (`SKILL.md` + `references/`) following the [Agent Skills specification](https://agentskills.io/specification). Instead of repeating long prompts every time you ask an AI to review or write Flutter code, you give the agent a skill once so it follows consistent, senior-level engineering rules.
@@ -25,6 +25,17 @@ When you ask an AI coding agent to "fix memory leaks in my Flutter widget," it o
 | Skill | What it covers | Status |
 | --- | --- | --- |
 | [`flutter-memory-audit`](skills/flutter-memory-audit/SKILL.md) | 24 lifecycle & memory checks (`FLM-01`–`FLM-24`), ownership rules, evidence classification, and DevTools verification | Initial version (`v1`); static evals passed; Flutter runtime verification pending |
+| [`product-discovery`](skills/product-discovery/SKILL.md) | User problems, workflows, evidence and problem hypotheses | Amended revision independently manually reviewed and approved; formal evals pending |
+| [`market-research`](skills/market-research/SKILL.md) | Evidence-led demand, segments, channels, feasibility and market signals | Amended revision independently manually reviewed and approved; formal evals pending |
+| [`competitor-analysis`](skills/competitor-analysis/SKILL.md) | Side-by-side alternatives, review evidence, unknowns and switching friction | Amended revision independently manually reviewed and approved; formal evals pending |
+| [`idea-validation`](skills/idea-validation/SKILL.md) | Bounded experiments, measurable hypotheses and proceed/pivot/stop decisions | Amended revision independently manually reviewed and approved; formal evals pending |
+
+### Idea discovery workflow
+
+Use the [product discovery workflow](workflows/product-discovery.md) to combine the four new skills before product planning. Start with any one skill when the task is narrower. The skills are technology-independent and can guide Flutter or other app projects.
+
+Try the [worked example](docs/DISCOVERY_EXAMPLE.md) (synthetic data). Run behavioral cases using the [evaluation guide](evals/DISCOVERY_EVALUATION.md). The workflow is a Markdown guide, not an automated orchestrator; model behavior and supported tools vary by client.
+
 
 ---
 
@@ -33,13 +44,13 @@ When you ask an AI coding agent to "fix memory leaks in my Flutter widget," it o
 ### Option A: Agents with Native Skill Support
 *(Antigravity, Claude Code, Cursor, Codex, etc.)*
 
-1. Copy the **entire** [`skills/flutter-memory-audit`](skills/flutter-memory-audit) folder (including `SKILL.md` and the `references/` subfolder) into your agent's skills directory.
+1. Copy the **entire** selected skill folder (for example, [`skills/flutter-memory-audit`](skills/flutter-memory-audit)), including its `SKILL.md` and referenced resources, into your agent's supported skills directory.
    - *Example (Windows / Antigravity):* `C:\Users\<your-user>\.gemini\config\skills\flutter-memory-audit\`
    - Paths vary by tool—check your AI client's documentation for its skills folder.
-2. Mention `flutter-memory-audit` in your prompt (examples below).
+2. Mention the skill name in your prompt. For product discovery, for example: “Use product-discovery to turn my app idea into a problem brief. Separate evidence from assumptions and propose the next learning step.” For memory audits, see the examples below.
 
 ### Option B: Any AI Chat (No Skill Support Needed)
-1. Attach or paste these three files into your chat context:
+1. For any skill, attach or paste its `SKILL.md` and the relevant references and template. For a memory audit:
    - [`skills/flutter-memory-audit/SKILL.md`](skills/flutter-memory-audit/SKILL.md)
    - [`skills/flutter-memory-audit/references/audit-checklist.md`](skills/flutter-memory-audit/references/audit-checklist.md)
    - [`skills/flutter-memory-audit/references/verification.md`](skills/flutter-memory-audit/references/verification.md)
@@ -76,8 +87,9 @@ New to Flutter memory management? Read the **[Beginner's Guide to Flutter Memory
 | [`skills/`](skills/) | Self-contained, reusable skills (`SKILL.md` + `references/`). |
 | [`docs/`](docs/) | Plain-English guides for beginners learning how the skills work. |
 | [`evals/flutter-memory-audit/`](evals/flutter-memory-audit/) | Single-file evaluation fixture (3 faulty + 5 safe cases) and baseline comparison results. |
+| [`workflows/`](workflows/) | Guides that coordinate individual skills and their artifacts. |
+| [`evals/`](evals/) | Discovery behavioral cases, rubrics and initial independent review record; formal evaluation results pending. |
 | [`scripts/`](scripts/) & [`tests/`](tests/) | Automated skill format validator and unit tests. |
-| [`assets/banners/`](assets/banners/) | Optional graphics for sharing/documentation. |
 
 ---
 
@@ -91,15 +103,15 @@ python scripts/validate_skills.py
 python -m unittest discover -s tests -v
 ```
 
-See [evaluation instructions](evals/flutter-memory-audit/README.md) and the [initial comparison results](evals/flutter-memory-audit/results/2026-12-26.md).
+See [memory-audit evaluation instructions](evals/flutter-memory-audit/README.md) and the [initial memory-audit comparison results](evals/flutter-memory-audit/results/2026-12-26.md). For discovery, see [behavioral evaluation instructions](evals/DISCOVERY_EVALUATION.md) and the [initial independent review record](evals/results/phase-1-independent-review-2026-12-31.md). Four standalone original reviews were followed by an independent re-review of the amended skills and a rubric-blind integrated workflow reasoning walkthrough. Approval is manual, not a formal behavioral evaluation. Matched no-skill runs, native activation checks and formal end-to-end evaluation remain pending. See the [PR #1 review history](https://github.com/pruthvi-IT/flutter-agent-skills/pull/1) for the amended-version review.
 
 ---
 
 ## Contributing
 
-Learn something, reproduce it, document the decision process, add both positive (buggy) and negative (safe) cases, and test it. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Learn something, reproduce it, document the decision process, add examples of expected behavior and boundary cases, and test it. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [skill development and review workflow](workflows/skill-development.md) for the author, independent review, re-review, coordinator checks and owner decision process.
 
-Planned areas: performance, architecture, networking, offline-first data, security, accessibility, testing, and mobile AI. No future skill is advertised as available until it has been added.
+Planned areas: product planning, UX, Flutter architecture, networking, offline-first data, security, accessibility, testing, release, maintenance and mobile AI. No future skill is advertised as available until it has been added.
 
 Inspiration for the initial skill: [Anil Kumar's Android memory leak post](https://www.linkedin.com/feed/update/urn:li:activity:7536361133062926336/). The Flutter-specific audit workflow and validation cases are written for this project.
 
