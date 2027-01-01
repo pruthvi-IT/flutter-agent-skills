@@ -21,3 +21,5 @@
 - Add the technology-neutral UX planning skill, reusable journey/state template, synthetic worked example and evaluation cases. Independent manual review approved the amended revision; formal behavioral evaluation, matched no-skill comparisons and native activation checks remain pending.
 
 - Add the technology-neutral UI design skill, reusable UI specification template, synthetic design guidance and evaluation cases. Independent manual review approved the amended revision; formal behavioral evaluation, matched no-skill comparisons and native activation checks remain pending.
+
+- Add the technology-neutral design system skill, reusable specification template, synthetic resolution and governance guidance and evaluation cases. Independent manual review approved the amended revision; formal behavioral evaluation, matched no-skill comparisons and native activation checks remain pending.
