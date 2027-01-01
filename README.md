@@ -31,6 +31,7 @@ When you ask an AI coding agent to "fix memory leaks in my Flutter widget," it o
 | [`idea-validation`](skills/idea-validation/SKILL.md) | Bounded experiments, measurable hypotheses and proceed/pivot/stop decisions | Amended revision independently manually reviewed and approved; formal evals pending |
 | [`prd-generation`](skills/prd-generation/SKILL.md) | Lean or full product requirements, scope, traceability, acceptance tests and owner review | Independently manually reviewed and approved; formal behavioral evaluation and native activation checks pending ([review record](evals/results/prd-generation-independent-review-2026-12-31.md)) |
 | [`mvp-scoping`](skills/mvp-scoping/SKILL.md) | Complete release slices, explicit boundaries, essential dependencies, feasibility and learning measures | Independently manually reviewed and approved on the exact reviewed revision; formal behavioral evaluation and native activation checks pending ([review record](evals/results/mvp-scoping-independent-review-2027-01-01.md)) |
+| [`feature-prioritization`](skills/feature-prioritization/SKILL.md) | Goal-based prioritization, dependency and safety gates, qualitative impact/effort and optional RICE/MoSCoW comparisons | Independently manually reviewed and approved on the exact reviewed revision; formal behavioral evaluation and native activation checks pending ([review record](evals/results/feature-prioritization-independent-review-2027-01-01.md)) |
 
 ### Idea discovery workflow
 
@@ -49,7 +50,7 @@ Try the [worked example](docs/DISCOVERY_EXAMPLE.md) (synthetic data). Run behavi
 1. Copy the **entire** selected skill folder (for example, [`skills/flutter-memory-audit`](skills/flutter-memory-audit)), including its `SKILL.md` and referenced resources, into your agent's supported skills directory.
    - *Example (Windows / Antigravity):* `C:\Users\<your-user>\.gemini\config\skills\flutter-memory-audit\`
    - Paths vary by tool—check your AI client's documentation for its skills folder.
-2. Mention the skill name in your prompt. For product discovery, for example: “Use product-discovery to turn my app idea into a problem brief. Separate evidence from assumptions and propose the next learning step.” For memory audits, see the examples below.
+2. Mention the skill name in your prompt. For product discovery, for example: “Use product-discovery to turn my app idea into a problem brief. Separate evidence from assumptions and propose the next learning step.” For prioritization, try: “Use feature-prioritization to compare my defined backlog for this release goal, protect essential work and show what can fit given the estimates I supplied.” For memory audits, see the examples below.
 
 ### Option B: Any AI Chat (No Skill Support Needed)
 1. For any skill, attach or paste its `SKILL.md` and the relevant references and template. For a memory audit:
