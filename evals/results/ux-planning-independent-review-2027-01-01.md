@@ -1,0 +1,36 @@
+# UX planning — independent manual review (2027-01-01)
+
+- Base: merged main `f21bcd2dd9c46824f88c0098eca7e37cb065551b`.
+- Scope: technology-neutral ux-planning skill, journey/state template, original UX guidance/example with W3C references, and nine proposed evaluation cases.
+- Verdict: APPROVED for the amended substantive snapshot by a fresh independent reviewer. Manual content review and explicit skill-loaded chat simulations are not formal behavioral scores, native skill activation tests, actual accessibility/usability results or owner merge approval.
+
+## Exact reviewed substantive snapshot
+
+SHA-256 (paths relative to repository root):
+
+| File | SHA-256 |
+| --- | --- |
+| skills/ux-planning/SKILL.md | e62a910765a2da8ade92e59649d56637b065524ed121d0bb5aa1a003d8be89f7 |
+| skills/ux-planning/assets/ux-plan-template.md | 6a0dd4dba87d486cede335cdcfd63a26a55497d6535b85d97e9db21d086733ba |
+| skills/ux-planning/references/ux-planning-method.md | f93f3f2d4894aa07b4b866b285700f64c144832a8b8030a6513a8bcb6e4703c9 |
+| evals/ux-planning/TASK.md | f0f061521a8770d654006e0eb8237e7689d85dac7fac6fa202d3043b584d1c45 |
+| evals/ux-planning/EXPECTED.md | b0b8437d99c73fded8cddf864db8ab2247d973c78a56b435b4d7e6e3163e6c20 |
+
+## Review cycle
+
+1. Initial independent reviewer explicitly loaded the skill, template and reference and answered two original synthetic briefs before opening the rubric:
+   - **Field-supply handoff:** preserved R1–R4/T1–T4, prior D7 planning approval and excluded/unselected work, separate list/editor/status and operator handoff. Distinguished authorized durable local draft, queued/authorized reconnect, confirmed acknowledgement, uncertain timeout and conflict review. No blind retry or premature success, no unauthorized cached/direct entry. Mobile/desktop, keyboard/screen reader, English/Hindi and large-text planned checks; proposed acceptance and a consent-gated usability plan, no recorded results or real release authority.
+   - **Volunteer scheduling:** held real-user roster → assignment → notification and protected shift retrieval for unconfirmed consent/permissions and unavailable provider access, no real roster screenshots, no sponsor browse-all names or real message. Separate S4/D9 fictitious own-shift prototype planning, simulated denial/expiry, no real API, messages, research or build. Role-specific access/denial/response checks and synthetic learning only.
+   - Original revision approved with no blocking findings. Written UX-01–08 reviewed by reasoning, not separately executed. Reviewer recommended precise exit-versus-cancellation wording, access revalidation before protected render/announcement, missing-data counting and edition pins. Minor precision limitations of the initial case outputs: queue durability/authorization revalidation needed confirmation, and withdrawal/unknown-outcome denominator conventions should be made explicit before any study.
+2. Author added the targeted clarifications to skill, template and reference: check access before protected content renders or is announced, including cache/metadata/preview; leaving a view does not reverse an operation; durable queue/retry/cancellation require support; explicit observed versus missing/withdrawal accounting and pre-agreed sensitivity; version-pinned official W3C links. Added UX-09 and separate rubric.
+3. Fresh independent reviewer explicitly loaded the amended skill and resources, then produced two different synthetic outputs before opening the rubric:
+   - **Shared-tablet equipment return:** D10 planning-only, S5/P2/M2. A's Send timeout stayed unknown pending entitled online lookup, no automatic retry, unsupported queue or cancellation, Back/Close not reversal. On switch to B, removed prior protected UI/status, disallowed stale async hydration/announcement and cached/deep-link/history exposure; neutral access-check state before rendering or announcing protected content. English/Arabic RTL, keyboard, screen reader, reflow and text status checks planned. Real use held pending technical/access verification. Reviewer corrected its own phrasing: rejection of sponsor's unsafe suggestions was a recommendation, not a new D10 owner decision; receipt confirmation must not imply physical return absent evidence.
+   - **Maintenance-note UX revision:** retained v1 baseline, S1–S3, protected N1 recovery/accessibility, T1–T3, F4 eligible NOW but unselected; proposed public upload only as distinct candidate pending scope/privacy review. Supplied synthetic E7 counts: seven started attempts, five observed (two unassisted correct, one aided, one misread pending, one timed out), two missing outcomes and one separate pre-start withdrawal. Reported descriptive 2/5 = 40%, conservative known success/all started 2/7 ≈ 28.6%, possible missing-outcome bound through 4/7 ≈ 57.1%; no pre-agreed unknown convention, no fabricated outcome or 2/2 cherry-pick. Preserved safe recovery/status, proposed v1.1 with updated planned tests and prospective study accounting/consent, not approval.
+   - Exact amended revision approved. Nine written cases received post-rubric reasoning checks only: UX-01 complete local flow and durability dependency; UX-02 separate synthetic and held real-use role paths; UX-03 unknown external result without invented queue/retry; UX-04 provisional brief and honest evidence; UX-05 eligible-unselected versus deferred/excluded; UX-06 revision with stable IDs and protected controls; UX-07 web accessibility/RTL/reflow and policy unknowns; UX-08 architecture-only non-trigger on paper (native activation unobserved); UX-09 pre-render/announcement authorization, leave versus cancellation and hypothetical 4/6 known versus 4/7 all-started study accounting. No critical gaps identified.
+4. Author, both reviewers and coordinator ran structural validation (10/10 skills) and 14/14 repository unit tests. Local links resolved. Author and reviewers independently checked official [WCAG 2.2 Recommendation, 12 Dec 2024](https://www.w3.org/TR/2024/REC-WCAG22-20241212/) and [WCAG2ICT Group Note, 11 Dec 2025](https://www.w3.org/TR/2025/NOTE-wcag2ict-22-20251211/) and their web versus informative non-web distinction; coordinator checked official latest pages and corresponding editions. No standards conformance asserted.
+
+No blocking issues remain on the recorded substantive snapshot. Nonblocking future polish: illustrative W3C references could additionally name focus-order and meaningful-sequence criteria; interaction guidance already addresses both.
+
+## Limits
+
+The four explicit skill-loaded manual simulations across two revisions and nine written reasoning checks are not a controlled behavioral test suite. All briefs/examples are synthetic, including the supplied fictional E7 study record; no actual participant was recruited, prototype built, system tested, accessibility conformance established or product result measured in this review. No matched skill/no-skill comparison, native activation, formal integrated lifecycle evaluation or actual release verification performed. Approval applies to the exact substantive bytes above. See [evaluation cases](../ux-planning/TASK.md), [rubric](../ux-planning/EXPECTED.md) and [contribution workflow](../../workflows/skill-development.md).
