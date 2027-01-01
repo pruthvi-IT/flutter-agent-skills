@@ -15,3 +15,5 @@
 - Add the technology-neutral MVP scoping skill, a scope decision template, synthetic worked example and evaluation cases. Independent manual review approved the amended revision; formal behavioral evaluation and native activation checks remain pending.
 
 - Add the technology-neutral feature prioritization skill, priority ledger, synthetic method example and evaluation cases. Independent manual review approved the amended revision; formal behavioral evaluation, matched no-skill comparisons and native activation checks remain pending.
+
+- Add the technology-neutral development roadmap skill, roadmap template, synthetic scheduling examples and evaluation cases. Independent manual review approved the amended revision; formal behavioral evaluation, matched no-skill comparisons and native activation checks remain pending.
