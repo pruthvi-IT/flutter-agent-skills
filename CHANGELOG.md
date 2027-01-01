@@ -11,3 +11,5 @@
 - Extend the README and contribution guidance to cover product discovery while preserving the existing Flutter memory skill and validator.
 
 - Add the technology-neutral PRD generation skill, a scalable PRD template, requirement-writing example and evaluation cases. Independent manual review approved the reviewed revision; formal behavioral evaluation and native activation checks remain pending.
+
+- Add the technology-neutral MVP scoping skill, a scope decision template, synthetic worked example and evaluation cases. Independent manual review approved the amended revision; formal behavioral evaluation and native activation checks remain pending.
